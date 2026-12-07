@@ -15,7 +15,7 @@ x-backend-env: &backend-env
 
 services:
   postgres:
-    image: postgres:17-bookworm@sha256:858bb5e98eed02eb8cafbcdc007f9a65d1b613972028944a8ec2133ccaf80d27
+    image: postgres:19-bookworm@sha256:f8b826440669ad283328d2ac8326682539eddd91867904ad5abf4ec19269d241
     # TLS with the image's self-signed certificate, so production settings (which
     # require TLS) work against this database too.
     command:
